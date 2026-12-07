@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "algoritmspack"
+version = "0.1.0"
+description = "Алгоритмический мини-пакет"
+readme = "README.md"
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["algoritmspack"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
