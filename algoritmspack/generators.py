@@ -44,7 +44,7 @@ def generate_nearly_sorted(list_size, seed=None):
 
     return result
 
-#*
+
 def generate_duplicates(list_size, seed=None):
     check_size(list_size)
 

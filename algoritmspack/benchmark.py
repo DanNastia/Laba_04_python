@@ -17,7 +17,7 @@ def measure_time(sort_function, numbers: list, runs: int = 5) -> float:
     total_time = 0.0
 
     for _ in range(runs):
-        data = numbers.copy()
+        data = numbers
         start = time.perf_counter()
         sort_function(data)
         total_time += time.perf_counter() - start
